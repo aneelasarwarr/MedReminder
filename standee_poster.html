@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicare Plus - MAD Project Expo Standee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A3 portrait;
+      margin: 0;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: #0F172A;
+      color: #0F172A;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+    /* Standee proportions: 2ft x 5ft ratio (approx 1 : 2.5) */
+    .standee-container {
+      width: 800px;
+      min-height: 1800px;
+      background: #FFFFFF;
+      position: relative;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    /* Top Brand Bar */
+    .top-header {
+      background: linear-gradient(135deg, #0F766E 0%, #0D9488 50%, #14B8A6 100%);
+      color: white;
+      padding: 30px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 5px solid #F59E0B;
+    }
+    .header-logo-area {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .app-icon-circle {
+      width: 70px;
+      height: 70px;
+      background: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 38px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+    .app-title-group h1 {
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+    }
+    .app-title-group p {
+      font-size: 14px;
+      color: #CCFBF1;
+      font-weight: 500;
+    }
+    .uni-badge {
+      text-align: right;
+    }
+    .uni-badge .uni-name {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: #FFFFFF;
+    }
+    .uni-badge .expo-tag {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 4px 12px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    /* Sub-Banner */
+    .hero-banner {
+      background: #F8FAFC;
+      border-bottom: 1px solid #E2E8F0;
+      padding: 24px 40px;
+      text-align: center;
+    }
+    .hero-banner h2 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #0F172A;
+      margin-bottom: 6px;
+    }
+    .hero-banner p {
+      font-size: 15px;
+      color: #0D9488;
+      font-weight: 600;
+    }
+
+    /* Main Body Layout: Left Content, Right Phone Mockups */
+    .standee-body {
+      display: flex;
+      flex: 1;
+      padding: 30px 40px;
+      gap: 30px;
+    }
+    .left-column {
+      flex: 1.15;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .right-column {
+      flex: 0.85;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Section Cards */
+    .section-card {
+      background: #FFFFFF;
+      border-radius: 16px;
+      border: 1px solid #E2E8F0;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+    }
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 17px;
+      font-weight: 700;
+      color: #0F172A;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #F1F5F9;
+      padding-bottom: 8px;
+    }
+    .section-title span.badge-num {
+      width: 26px;
+      height: 26px;
+      background: #0D9488;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .summary-text {
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: #475569;
+    }
+
+    /* Problem vs Solution Grid */
+    .vs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .vs-box {
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+    .problem-box {
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      color: #991B1B;
+    }
+    .problem-box h4 {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #DC2626;
+      font-size: 13px;
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+    .solution-box {
+      background: #F0FDF4;
+      border: 1px solid #BBF7D0;
+      color: #166534;
+    }
+    .solution-box h4 {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #16A34A;
+      font-size: 13px;
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+
+    /* Features List */
+    .feature-item {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .feature-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: #E6FFFA;
+      color: #0D9488;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .feature-desc h5 {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #0F172A;
+      margin-bottom: 2px;
+    }
+    .feature-desc p {
+      font-size: 12px;
+      color: #64748B;
+      line-height: 1.4;
+    }
+
+    /* Tech Stack Pills */
+    .tech-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tech-pill {
+      padding: 6px 14px;
+      background: #F1F5F9;
+      color: #334155;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid #E2E8F0;
+    }
+    .tech-pill.highlight {
+      background: #E6FFFA;
+      color: #0F766E;
+      border-color: #99F6E4;
+    }
+
+    /* Right Column: Phone Screen Mockups */
+    .phone-mockup-container {
+      background: #0F172A;
+      border-radius: 28px;
+      padding: 10px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+      border: 3px solid #334155;
+    }
+    .phone-screen {
+      background: #F8FAFC;
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .phone-header {
+      background: #0D9488;
+      color: white;
+      padding: 12px 14px;
+      font-size: 12px;
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .phone-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .mini-card {
+      background: white;
+      border-radius: 10px;
+      padding: 10px;
+      border: 1px solid #E2E8F0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    }
+    .mini-med-card {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .mini-med-icon {
+      width: 32px;
+      height: 32px;
+      background: #E6FFFA;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+    .mini-med-info h6 {
+      font-size: 11.5px;
+      font-weight: bold;
+      color: #0F172A;
+    }
+    .mini-med-info span {
+      font-size: 10px;
+      color: #64748B;
+    }
+    .tag-badge {
+      margin-left: auto;
+      padding: 3px 8px;
+      background: #DCFCE7;
+      color: #15803D;
+      border-radius: 12px;
+      font-size: 9.5px;
+      font-weight: bold;
+    }
+
+    /* Doctor Mini Card in Mockup */
+    .mini-doc-card {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .mini-doc-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #E2E8F0;
+      object-fit: cover;
+    }
+
+    /* Bottom: Group Details & Supervisor */
+    .bottom-info-section {
+      background: #F8FAFC;
+      border-top: 2px solid #E2E8F0;
+      padding: 24px 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .info-block h4 {
+      font-size: 14px;
+      font-weight: 800;
+      color: #0D9488;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .member-list {
+      list-style: none;
+    }
+    .member-list li {
+      font-size: 13px;
+      font-weight: 600;
+      color: #334155;
+      margin-bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .member-list li span.roll {
+      color: #64748B;
+      font-weight: normal;
+    }
+    .supervisor-box {
+      font-size: 13.5px;
+      color: #1E293B;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+    .supervisor-box p {
+      font-size: 12px;
+      color: #64748B;
+      font-weight: 500;
+    }
+
+    /* Footer */
+    .standee-footer {
+      background: #0F172A;
+      color: white;
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 600;
+      border-top: 4px solid #0D9488;
+    }
+    .footer-dept {
+      color: #38BDF8;
+      font-weight: 700;
+    }
+
+    /* Print Button helper */
+    .print-bar {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      background: #0D9488;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 14px;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      border: none;
+      z-index: 1000;
+    }
+    @media print {
+      body {
+        padding: 0;
+        background: white;
+      }
+      .print-bar {
+        display: none;
+      }
+      .standee-container {
+        box-shadow: none;
+        width: 100%;
+        min-height: 100vh;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Print Button -->
+  <button class="print-bar" onclick="window.print()">🖨️ Print Standee / Save as PDF</button>
+
+  <div class="standee-container">
+
+    <!-- 1. Top Header (Whiteboard layout: Logo + COMSATS) -->
+    <header class="top-header">
+      <div class="header-logo-area">
+        <div class="app-icon-circle">🏥</div>
+        <div class="app-title-group">
+          <h1>MEDICARE PLUS</h1>
+          <p>Smart Medicine Reminder & Doctor Consultation System</p>
+        </div>
+      </div>
+      <div class="uni-badge">
+        <div class="uni-name">COMSATS</div>
+        <div class="expo-tag">MAD PROJECT EXPO 2026</div>
+      </div>
+    </header>
+
+    <!-- 2. Hero Headline -->
+    <div class="hero-banner">
+      <h2>Mobile Application Development (MAD) Semester Project</h2>
+      <p>Dart with Flutter • Offline SQLite Database • Material 3 Design</p>
+    </div>
+
+    <!-- 3. Standee Main Body -->
+    <div class="standee-body">
+
+      <!-- LEFT COLUMN: Content & Details -->
+      <div class="left-column">
+
+        <!-- Project Objective / Short Summary -->
+        <div class="section-card">
+          <div class="section-title">
+            <span class="badge-num">1</span>
+            <span>Project Objective & Short Summary</span>
+          </div>
+          <p class="summary-text">
+            <strong>Medicare Plus</strong> is a comprehensive digital healthcare companion designed to resolve medication non-adherence and streamline patient-doctor interaction. The application enables patients to schedule dose alarms with exact meals and frequencies, monitor daily vitals, and book certified doctor appointments from home, while empowering doctors with a dedicated management portal.
+          </p>
+        </div>
+
+        <!-- Problem -> Solution -->
+        <div class="section-card">
+          <div class="section-title">
+            <span class="badge-num">2</span>
+            <span>Problem ➔ Solution Statement</span>
+          </div>
+          <div class="vs-grid">
+            <div class="vs-box problem-box">
+              <h4>⚠️ The Problem</h4>
+              <p>• 50%+ patients miss doses or take medicine incorrectly.</p>
+              <p>• Difficulty accessing specialists for timely consultations.</p>
+              <p>• Unorganized paper prescriptions and untracked vitals.</p>
+            </div>
+            <div class="vs-box solution-box">
+              <h4>✅ Medicare Solution</h4>
+              <p>• Automated smart alarms with dosage, meal & type tracking.</p>
+              <p>• Real-time doctor appointment booking from home.</p>
+              <p>• Digital SQLite vitals logger & doctor prescription notes.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key App Features -->
+        <div class="section-card">
+          <div class="section-title">
+            <span class="badge-num">3</span>
+            <span>Core System Modules</span>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">⏰</div>
+            <div class="feature-desc">
+              <h5>Smart Dose Reminder & Intake Tracker</h5>
+              <p>Full CRUD for Tablets, Syrups, Capsules & Injections with live adherence rate calculation (e.g., 75% taken today).</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">👨‍⚕️</div>
+            <div class="feature-desc">
+              <h5>Online Doctor Appointment Booking</h5>
+              <p>Browse doctors by specialty, ratings & experience; select date, time slots, and submit consultation reasons.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">🩺</div>
+            <div class="feature-desc">
+              <h5>Dedicated Doctor Portal</h5>
+              <p>Dual-role login: Doctors review incoming requests, approve/reject visits, and attach digital prescription notes.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">❤️</div>
+            <div class="feature-desc">
+              <h5>Daily Health Vitals & SOS Emergency</h5>
+              <p>Log Blood Pressure, Blood Sugar, Heart Rate & Weight. Quick 1-tap direct dialer for Rescue 1122 & Edhi 115.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technology Stack -->
+        <div class="section-card">
+          <div class="section-title">
+            <span class="badge-num">4</span>
+            <span>Technology Stack & Architecture</span>
+          </div>
+          <div class="tech-pills">
+            <span class="tech-pill highlight">Flutter 3.47</span>
+            <span class="tech-pill highlight">Dart 3.13</span>
+            <span class="tech-pill highlight">SQLite (sqflite)</span>
+            <span class="tech-pill">Offline-First Architecture</span>
+            <span class="tech-pill">Plus Jakarta Sans Font</span>
+            <span class="tech-pill">Material 3 Theming</span>
+            <span class="tech-pill">Dual-Role Authentication</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT COLUMN: App Screenshots & Visual Mockups (Whiteboard Sketch) -->
+      <div class="right-column">
+
+        <!-- Phone Mockup 1: Dashboard & Medicine Reminders -->
+        <div class="phone-mockup-container">
+          <div class="phone-screen">
+            <div class="phone-header">
+              <span>Medicare Dashboard</span>
+              <span>08:30 AM</span>
+            </div>
+            <div class="phone-body">
+              <!-- Today's Adherence Card -->
+              <div class="mini-card" style="background: linear-gradient(135deg, #0F766E, #0D9488); color: white;">
+                <div style="display:flex; justify-content:space-between; font-weight:bold; font-size:11px;">
+                  <span>Today's Adherence</span>
+                  <span>3 / 4 Taken</span>
+                </div>
+                <div style="background:rgba(255,255,255,0.3); height:6px; border-radius:4px; margin:8px 0;">
+                  <div style="background:white; width:75%; height:100%; border-radius:4px;"></div>
+                </div>
+                <span style="font-size:10px; opacity:0.9;">75% completed for today</span>
+              </div>
+
+              <!-- Medicine Item 1 -->
+              <div class="mini-card mini-med-card">
+                <div class="mini-med-icon">💊</div>
+                <div class="mini-med-info">
+                  <h6>Panadol Extra</h6>
+                  <span>500 mg • 08:00 AM • After Food</span>
+                </div>
+                <span class="tag-badge">✓ Taken</span>
+              </div>
+
+              <!-- Medicine Item 2 -->
+              <div class="mini-card mini-med-card">
+                <div class="mini-med-icon">🧴</div>
+                <div class="mini-med-info">
+                  <h6>Hydryllin Syrup</h6>
+                  <span>10 ml • 02:00 PM • After Food</span>
+                </div>
+                <span class="tag-badge" style="background:#FEF3C7; color:#B45309;">Pending</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phone Mockup 2: Doctor Appointment Booking -->
+        <div class="phone-mockup-container" style="margin-top: 10px;">
+          <div class="phone-screen">
+            <div class="phone-header" style="background:#2563EB;">
+              <span>Find & Book Doctors</span>
+              <span>⭐ 4.9</span>
+            </div>
+            <div class="phone-body">
+              <!-- Doctor 1 -->
+              <div class="mini-card mini-doc-card">
+                <img src="assets/images/doctor_ayesha.jpg" class="mini-doc-avatar" alt="Dr. Ayesha" onerror="this.src='https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=100'">
+                <div>
+                  <h6 style="font-size:11.5px; font-weight:bold;">Dr. Ayesha Malik</h6>
+                  <span style="font-size:10px; color:#2563EB; font-weight:600;">Cardiologist</span>
+                  <div style="font-size:9.5px; color:#64748B;">City Health Hospital • 8+ Yrs</div>
+                </div>
+                <span style="margin-left:auto; background:#2563EB; color:white; font-size:9px; padding:3px 7px; border-radius:6px; font-weight:bold;">Book</span>
+              </div>
+
+              <!-- Doctor 2 -->
+              <div class="mini-card mini-doc-card">
+                <img src="assets/images/doctor_farhan.jpg" class="mini-doc-avatar" alt="Dr. Farhan" onerror="this.src='https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=100'">
+                <div>
+                  <h6 style="font-size:11.5px; font-weight:bold;">Dr. Farhan Saeed</h6>
+                  <span style="font-size:10px; color:#2563EB; font-weight:600;">Consultant Neurologist</span>
+                  <div style="font-size:9.5px; color:#64748B;">National Hospital • 12+ Yrs</div>
+                </div>
+                <span style="margin-left:auto; background:#2563EB; color:white; font-size:9px; padding:3px 7px; border-radius:6px; font-weight:bold;">Book</span>
+              </div>
+
+              <!-- Appointment Status Badge Box -->
+              <div class="mini-card" style="border-left: 4px solid #10B981;">
+                <div style="display:flex; justify-content:space-between; font-size:10.5px;">
+                  <strong>Upcoming Appointment</strong>
+                  <span style="color:#10B981; font-weight:bold;">Approved</span>
+                </div>
+                <div style="font-size:10px; color:#64748B; margin-top:2px;">Tomorrow at 10:30 AM with Dr. Ayesha</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- 4. Group Details & Supervisor Section (Whiteboard layout) -->
+    <div class="bottom-info-section">
+      <div class="info-block">
+        <h4>👥 Group Members</h4>
+        <ul class="member-list">
+          <li>
+            <span>Aneela Sarwar</span>
+            <span class="roll">FA21-BCS-XXX</span>
+          </li>
+          <li>
+            <span>Group Member 2</span>
+            <span class="roll">FA21-BCS-XXX</span>
+          </li>
+          <li>
+            <span>Group Member 3</span>
+            <span class="roll">FA21-BCS-XXX</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="info-block">
+        <h4>🎓 Supervised By</h4>
+        <div class="supervisor-box">
+          Dr. / Prof. [Supervisor Name]
+          <p>Assistant Professor / Lecturer</p>
+          <p>Mobile Application Development (MAD)</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. Standee Footer (Whiteboard layout: Department of CS) -->
+    <footer class="standee-footer">
+      <div class="footer-dept">Department of Computer Science</div>
+      <div>COMSATS University Islamabad</div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
